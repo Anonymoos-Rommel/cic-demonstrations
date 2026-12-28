@@ -46,16 +46,15 @@ External independent reproduction is pending. See [VALIDATION-STATUS.md](VALIDAT
 
 ## How this repository is organised
 
-`main` holds the rules, the licensing and **Baseline 01**. Every later demonstration lives on **its own branch**, documented there and nowhere else; `main` deliberately does not index them, so it does not go stale when a branch is added.
-
-- **Branch naming:** `baseline/<NN>-<date>-<short-name>`. List them with:
+- **`main` is the collection.** Each demonstration appears on `main` as its own directory, `baselines/<NN>-<date>-<short-name>/`, in the state in which it was recorded. Its own `BASELINE-<NN>.md` states the pins, what was measured, the explicit limits and the status. `main` receives a demonstration only when it is recorded; it is not a development line.
+- **The branches are the development lines.** Work on a demonstration continues on a branch named `baseline/<NN>-<date>-<short-name>`, with its own isolated history. A branch can be ahead of what `main` shows; `main` does not follow it commit by commit, and the branches are deliberately not listed here, so this file does not go stale. List them with:
   ```
   git ls-remote --heads https://github.com/CentralInfraCore/cic-demonstrations.git 'baseline/*'
   ```
-- **What a baseline branch contains:** `baselines/<NN>-<date>-<short-name>/` with its own `BASELINE-<NN>.md` (pins, what was measured, explicit limits, status) and a `SHA256SUMS` of that directory. Pins name exact source revisions of the other repositories; no source code is copied here.
-- **Each branch is authoritative for itself.** Its status (developer run, independent reproduction), its limits and its date are stated on the branch. Read the limits before the results.
-- **Nothing on any branch is a release, a production acceptance, or a statement that a complete infrastructure-management proof of concept exists.** A baseline that touches a real cloud says so in its own document and states what was and was not measured.
-- A branch is not edited after its baseline is frozen; a correction is a new commit that says what it corrects.
+- **A directory contains no source code.** Pins name exact revisions of the other repositories; a `SHA256SUMS` covers the directory.
+- **Each demonstration is authoritative for itself.** Its status (developer run, independent reproduction), its limits and its date are in its own document. Read the limits before the results.
+- **Nothing here is a release, a production acceptance, or a statement that a complete infrastructure-management proof of concept exists.** A demonstration that touches a real cloud says so in its own document and states what was and was not measured.
+- A recorded directory on `main` is not rewritten; a correction is a new commit that says what it corrects.
 
 ## What is deliberately not here
 
