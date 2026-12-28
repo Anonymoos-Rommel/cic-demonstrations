@@ -44,6 +44,19 @@ External independent reproduction is pending. See [VALIDATION-STATUS.md](VALIDAT
 4. [DIGESTS.md](DIGESTS.md) — which digests cover which artifact (originals and translations are kept apart).
 5. [LICENSING.md](LICENSING.md).
 
+## How this repository is organised
+
+`main` holds the rules, the licensing and **Baseline 01**. Every later demonstration lives on **its own branch**, documented there and nowhere else; `main` deliberately does not index them, so it does not go stale when a branch is added.
+
+- **Branch naming:** `baseline/<NN>-<date>-<short-name>`. List them with:
+  ```
+  git ls-remote --heads https://github.com/CentralInfraCore/cic-demonstrations.git 'baseline/*'
+  ```
+- **What a baseline branch contains:** `baselines/<NN>-<date>-<short-name>/` with its own `BASELINE-<NN>.md` (pins, what was measured, explicit limits, status) and a `SHA256SUMS` of that directory. Pins name exact source revisions of the other repositories; no source code is copied here.
+- **Each branch is authoritative for itself.** Its status (developer run, independent reproduction), its limits and its date are stated on the branch. Read the limits before the results.
+- **Nothing on any branch is a release, a production acceptance, or a statement that a complete infrastructure-management proof of concept exists.** A baseline that touches a real cloud says so in its own document and states what was and was not measured.
+- A branch is not edited after its baseline is frozen; a correction is a new commit that says what it corrects.
+
 ## What is deliberately not here
 
 Internal review material and security finding material is not published in this repository.

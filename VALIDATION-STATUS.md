@@ -15,3 +15,6 @@ CI results on the pinned commits (reported by the developers): CIC_Relay `2db0cb
 | 01 | **Pending.** Nobody outside the CIC developers has reproduced it yet. |
 
 Entries in the second table are added only for a reproduction by someone outside the developers, with their own run's `REPORT.md`.
+
+## Later baselines
+The validation status of every later baseline is stated in that baseline's own document on its own branch (see "How this repository is organised" in the README). This file is not updated for them.
