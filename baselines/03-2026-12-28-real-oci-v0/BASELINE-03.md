@@ -5,7 +5,7 @@ Run date: 2026-12-28. Real Oracle Cloud Infrastructure (region eu-frankfurt-1, a
 ## Pins
 | Element | Value |
 |---|---|
-| CentralInfraCore/CIC_Relay, code that ran the write phase | `d98f1b3ab5d7bd504a31c555990fbd1133c5a7ee` (before the squash into `main`; its content is in the merge below) |
+| CentralInfraCore/CIC_Relay, code that ran the write phase | `d98f1b3ab5d7bd504a31c555990fbd1133c5a7ee` (an ancestor of the merge below; the later commits of PR #345 changed only the host response limit, formatting and doc comments) |
 | CIC_Relay `main` after PR #345 | `4d4985175639c72fbbfedf02ad0b46f348f39a74` (post-merge CI green) |
 | Relay binary | sha256 `61c67fc75e0a7ed86b6bb9f81c5600e761d4335453e2444eb647ec17b954efec` (identical to Baseline 02: the PR changed tests and one script only) |
 | Instance parameters (micro shape) | sha256 `15e501ca6c1d024e9d303b290672422562158f402ae48fdf72337cf887a5bcd0` |
