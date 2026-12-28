@@ -1,0 +1,28 @@
+=== recovery.sh pinned4 /run/user/1000/cic-demo/runs/pinned4/recovery
+0 adopt: (200, 'ADOPTED')
+1 conformant: HTTP 200
+chain 751b0f837bfa | verdict: ['CONFORMANT'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+-- external drift made at the provider (env tag prod -> dev)
+2 drift: HTTP 200
+chain b786d20d8470 | verdict: ['DRIFT'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+3 recover (CIC UPDATE): (200, 'COMPLETED', 'e3bdf2b465b73d5c')
+   before: ledger=fdde01c9401c6db0 packages=3 provider_reads=3 provider_writes=0
+   after:  ledger=cf621e61234e0d98 packages=5 provider_reads=4 provider_writes=1
+4 update evidence package: (200, True, '')
+5 conformant-after-update: HTTP 200
+chain 973f90932f00 | verdict: ['CONFORMANT'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+update package offline: accepted = True
+DRIFT evidence : verdict: ['DRIFT'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+after evidence : verdict: ['CONFORMANT'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+Decision.observe_digest is the projection of a read the host made LINK (1 record)
+that read's response body is the body the DRIFT chain recorded LINK 
+Decision.etag is that read's revision                          LINK 
+the write's If-Match is that revision                          LINK 
+Decision target is the object and binding of that read         LINK 
+Decision names the contract of that projection                 LINK 
+the Approval names the Decision, the record names both         LINK 
+sent body is the body the record's digest names                LINK 
+a read after the write exists and the after-chain recorded its body LINK 
+the state after differs from the state the DRIFT chain recorded LINK 
+provider writes: 1 ({"method": "PUT", "path": "/20160918/vcns/ocid1.vcn.oc1.eu-frankfurt-1.demovcn00000001", "status": 200})
+exit 0

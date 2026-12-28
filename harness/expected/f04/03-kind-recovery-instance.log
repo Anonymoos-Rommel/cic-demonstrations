@@ -1,0 +1,17 @@
+=== kind-recovery.sh f04 instance /run/user/1000/cic-demo/runs/rf04/instance
+0 adopt vcn: HTTP 200, adopt instance: HTTP 200
+1 conformant: HTTP 200 ['INCOMPLETE']
+chain 6282805af2df | verdict: [] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+-- external drift made at the provider (env tag prod -> dev)
+2 drift: HTTP 200 ['DRIFT']
+chain 1c2ea7036294 | verdict: ['DRIFT'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+3 recover (CIC UPDATE): (200, 'COMPLETED', '64084d2d03b833c8')
+   before: ledger=2cb44b189550f7df packages=5 provider_reads=12 provider_writes=0
+   after:  ledger=a341e11025cc8707 packages=7 provider_reads=13 provider_writes=1
+4 update evidence package: (200, True, '')
+5 conformant-after-update: HTTP 200 ['INCOMPLETE']
+chain d7f7e1303302 | verdict: [] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+recovered: INCOMPLETE again, fully accepted
+update package offline: accepted = True
+provider writes: 1 ({"method": "PUT", "path": "/20160918/instances/ocid1.instance.oc1.eu-frankfurt-1.demoinstance000001", "status": 200})
+exit 0

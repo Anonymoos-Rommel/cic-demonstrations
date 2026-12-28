@@ -1,0 +1,8 @@
+=== packages-verify.sh relation5 relay /run/user/1000/cic-demo/runs/r5/packages
+adoption-20905113575c6e5db79310f7838af6d2323345ba9080eaec2c05a00f5e448428	adoption	vcn	ACCEPTED	roles=null
+adoption-852b04dee14f28b54eae8c90acb36d4d8add3844b63e166d75230213b41239f2	adoption	subnet	ACCEPTED	roles=null
+adoption-b09efe4a93ba06e3c2b6f448ca164adafadef71a789e54da6ba37843f511417c	adoption	instance	ACCEPTED	roles=[{"Member": "subnetId", "Op": "", "Token": "cic-ref:ocid1.compartment.oc1..demoscope0001:prod-subnet"}]
+delete-0cffb35480f449ee83321aea7184a64fe0aa29c1b35a3828af0c6832fb46c62d	delete	vcn	ACCEPTED	roles=null
+delete-8b0d303ca8863c428b578a970d35d47b688789565055ffc2de4467ce04e9027f	delete	subnet	ACCEPTED	roles=null
+delete-bd49402232ef25ca8cf41790c1435c988d2c4d057860aa9737e48795d249c9e8	delete	instance	ACCEPTED	roles=null
+exit 0

@@ -1,0 +1,99 @@
+{
+ "attachments": [
+  {
+   "compartmentId": "ocid1.compartment.oc1..demoscope0001",
+   "id": "ocid1.vnicattachment.oc1.eu-frankfurt-1.demoattach0000001",
+   "instanceId": "ocid1.instance.oc1.eu-frankfurt-1.demoinstance000001",
+   "lifecycleState": "ATTACHED",
+   "nicIndex": 0,
+   "subnetId": "ocid1.subnet.oc1.eu-frankfurt-1.demosubnet0000001"
+  }
+ ],
+ "bootVolumeAttachments": [
+  {
+   "availabilityDomain": "AD-1",
+   "bootVolumeId": "ocid1.bootvolume.oc1.eu-frankfurt-1.demoboot000000001",
+   "compartmentId": "ocid1.compartment.oc1..demoscope0001",
+   "id": "ocid1.instancebootvolumeattachment.oc1.eu-frankfurt-1.demobootatt0000001",
+   "instanceId": "ocid1.instance.oc1.eu-frankfurt-1.demoinstance000001",
+   "lifecycleState": "ATTACHED"
+  }
+ ],
+ "bootVolumes": [
+  {
+   "compartmentId": "ocid1.compartment.oc1..demoscope0001",
+   "id": "ocid1.bootvolume.oc1.eu-frankfurt-1.demoboot000000001",
+   "lifecycleState": "AVAILABLE",
+   "sizeInGBs": 50
+  }
+ ],
+ "instances": [
+  {
+   "availabilityDomain": "AD-1",
+   "compartmentId": "ocid1.compartment.oc1..demoscope0001",
+   "definedTags": {},
+   "displayName": "prod-instance",
+   "freeformTags": {
+    "env": "prod"
+   },
+   "id": "ocid1.instance.oc1.eu-frankfurt-1.demoinstance000001",
+   "imageId": "ocid1.image.oc1.eu-frankfurt-1.demoimage00000001",
+   "lifecycleState": "RUNNING",
+   "shape": "VM.Standard.E4.Flex",
+   "shapeConfig": {
+    "memoryInGBs": 16,
+    "ocpus": 2
+   },
+   "sourceDetails": {
+    "imageId": "ocid1.image.oc1.eu-frankfurt-1.demoimage00000001",
+    "sourceType": "image"
+   }
+  }
+ ],
+ "subnets": [
+  {
+   "cidrBlock": "10.0.1.0/24",
+   "compartmentId": "ocid1.compartment.oc1..demoscope0001",
+   "definedTags": {},
+   "displayName": "prod-subnet",
+   "freeformTags": {
+    "env": "prod"
+   },
+   "id": "ocid1.subnet.oc1.eu-frankfurt-1.demosubnet0000001",
+   "lifecycleState": "AVAILABLE",
+   "prohibitPublicIpOnVnic": true,
+   "vcnId": "ocid1.vcn.oc1.eu-frankfurt-1.demovcn00000001"
+  },
+  {
+   "cidrBlock": "10.0.2.0/24",
+   "compartmentId": "ocid1.compartment.oc1..demoscope0001",
+   "definedTags": {},
+   "displayName": "prod-subnet-b",
+   "freeformTags": {
+    "env": "prod"
+   },
+   "id": "ocid1.subnet.oc1.eu-frankfurt-1.demosubnet0000002",
+   "lifecycleState": "AVAILABLE",
+   "prohibitPublicIpOnVnic": true,
+   "vcnId": "ocid1.vcn.oc1.eu-frankfurt-1.demovcn00000001"
+  }
+ ],
+ "vcns": [
+  {
+   "cidrBlocks": [
+    "10.0.0.0/16",
+    "10.1.0.0/16"
+   ],
+   "compartmentId": "ocid1.compartment.oc1..demoscope0001",
+   "definedTags": {},
+   "displayName": "prod-vcn",
+   "dnsLabel": "prod",
+   "freeformTags": {
+    "env": "prod",
+    "team": "net"
+   },
+   "id": "ocid1.vcn.oc1.eu-frankfurt-1.demovcn00000001",
+   "lifecycleState": "AVAILABLE"
+  }
+ ]
+}

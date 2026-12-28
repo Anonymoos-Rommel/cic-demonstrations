@@ -1,0 +1,23 @@
+=== three-objects.sh relation5 /run/user/1000/cic-demo/runs/r5/three
+adopt	vcn HTTP 200, subnet HTTP 200, instance HTTP 200
+1-observe vcn	HTTP 200 ['CONFORMANT'] | verdict: ['CONFORMANT'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+1-observe subnet	HTTP 200 ['CONFORMANT'] | verdict: ['CONFORMANT'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+1-observe instance	HTTP 200 ['INCOMPLETE'] | verdict: [] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+drift	the env tag of all three set to dev at the provider, outside the relay
+2-drift vcn	HTTP 200 ['DRIFT'] | verdict: ['DRIFT'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+2-drift subnet	HTTP 200 ['DRIFT'] | verdict: ['DRIFT'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+2-drift instance	HTTP 200 ['DRIFT'] | verdict: ['DRIFT'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+recover vcn	(200, 'COMPLETED')
+recover subnet	(200, 'COMPLETED')
+recover instance	(200, 'COMPLETED')
+provider writes	before: ledger=57446740b437e5e5 packages=5 provider_reads=16 provider_writes=0 | after: ledger=2d07077f6bcba413 packages=9 provider_reads=19 provider_writes=3
+update evidence	vcn HTTP 200, subnet HTTP 200, instance HTTP 200
+5-recovered vcn	HTTP 200 ['CONFORMANT'] | verdict: ['CONFORMANT'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+5-recovered subnet	HTTP 200 ['CONFORMANT'] | verdict: ['CONFORMANT'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+5-recovered instance	HTTP 200 ['INCOMPLETE'] | verdict: [] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+update package offline	update-3fa31e956e8ffdbdd accepted under subnet-package-policy.json
+update package offline	update-42aacee11e8184bfa accepted under package-policy.json
+update package offline	update-994a7a4aeeb32ed43 accepted under instance-package-policy.json
+provider writes in total	3: PUT ocid1.vcn.oc1.eu-frankfurt-1.demov, PUT ocid1.subnet.oc1.eu-frankfurt-1.de, PUT ocid1.instance.oc1.eu-frankfurt-1.
+aggregate	chains with a full_acceptance other than ACCEPTED: 0
+exit 0

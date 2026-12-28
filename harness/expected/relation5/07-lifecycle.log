@@ -1,0 +1,17 @@
+=== lifecycle.sh relation5 /run/user/1000/cic-demo/runs/r5/lifecycle
+first-create-vcn	PASS http=200
+first-create-subnet	PASS http=200
+first-create-instance	PASS http=200
+first-delete-vcn-refused	PASS refused http=422 HAS_DEPENDENTS HAS_DEPENDENTS: the object is referred to by the create sha256:3b1bcdc047c9279b6
+first-delete-subnet-refused	PASS refused http=422 HAS_DEPENDENTS HAS_DEPENDENTS: the object is referred to by the create sha256:bb121e7cada9c34b8
+first-delete-instance-ok	PASS http=200
+first-close-instance	PASS http=200
+first-delete-subnet-ok	PASS http=200
+first-close-subnet	PASS http=200
+first-delete-vcn-ok	PASS http=200
+first-close-vcn	PASS http=200
+second-create-vcn	PASS http=200
+second-create-subnet	PASS http=200
+second-create-instance	PASS http=200
+provider writes: 9
+exit 0

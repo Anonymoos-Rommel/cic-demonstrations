@@ -1,0 +1,14 @@
+=== adoption-lifecycle.sh f04 /run/user/1000/cic-demo/runs/rf04/adoption
+adopt-vcn	PASS http=200
+adopt-subnet	PASS http=200
+adopt-instance	PASS http=200
+delete-vcn-refused	PASS refused http=422 HAS_DEPENDENTS
+delete-subnet-refused	PASS refused http=422 HAS_DEPENDENTS
+delete-instance-ok	PASS http=200
+close-instance	PASS http=200
+delete-subnet-ok	PASS http=200
+close-subnet	PASS http=200
+delete-vcn-ok	PASS http=200
+close-vcn	PASS http=200
+provider writes: 3
+exit 0

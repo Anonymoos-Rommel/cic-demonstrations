@@ -1,0 +1,8 @@
+=== recovery-gate.sh relation5
+relay answer: HTTP 200 None
+chain 793cbfd8bc86 | verdict: ['DRIFT'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: NOT_ACCEPTED
+gate closed: no Decision is issued
+before: ledger=da37a7d2b1c1328b packages=3 provider_reads=1 provider_writes=0
+after:  ledger=da37a7d2b1c1328b packages=3 provider_reads=2 provider_writes=0
+recovery-gate-verifier-rejected	PASS
+exit 0

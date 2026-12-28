@@ -1,0 +1,11 @@
+=== semantic-negative.sh pinned4
+control	PASS	http=200	error=	conformant_in_answer=yes	full_acceptance=yes	provider_reads=1
+other-object-requested	PASS	http=400	error=Invalid request: error executing step "e2e.bind@1.0.0.bind({correspondence_b64=input.correspondence_b64, evidence_b64=input.evidence_b64, object_projection_b64=input.object_projection_b64, observation_b64=observed.result#b64, observed_kind=input.observed_ki
+other-object-and-binding-resource	PASS	http=400	error=Invalid request: workflow "wf.m1.observe@1.0" failed: input of step "e2e.bind@1.0.0.bind({correspondence_b64=input.correspondence_b64, evidence_b64=input.evidence_b64, object_projection_b64=input.object_projection_b64, observation_b64=observed.re
+different-binding-digest	PASS	http=400	error=Invalid request: workflow "wf.m1.observe@1.0" failed: input of step "e2e.bind@1.0.0.bind({correspondence_b64=input.correspondence_b64, evidence_b64=input.evidence_b64, object_projection_b64=input.object_projection_b64, observation_b64=observed.result#b64,
+different-binding-key	PASS	http=200	error=	conformant_in_answer=yes	full_acceptance=no	provider_reads=1
+different-intent-projection	PASS	http=200	error=	conformant_in_answer=no	full_acceptance=no	provider_reads=1
+different-intent-evidence-digest	PASS	http=400	error=Invalid request: error executing step "e2e.bind@1.0.0.bind({correspondence_b64=input.correspondence_b64, evidence_b64=input.evidence_b64, object_projection_b64=input.object_projection_b64, observation_b64=observed.result#b64, observed_kind=input.o
+different-intent-schema	PASS	http=200	error=	conformant_in_answer=yes	full_acceptance=no	provider_reads=1
+different-correspondence	PASS	http=400	error=Invalid request: error executing step "e2e.bind@1.0.0.bind({correspondence_b64=input.correspondence_b64, evidence_b64=input.evidence_b64, object_projection_b64=input.object_projection_b64, observation_b64=observed.result#b64, observed_kind=input.observed_
+exit 0
