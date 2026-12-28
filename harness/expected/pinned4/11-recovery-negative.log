@@ -1,0 +1,9 @@
+=== recovery-negative.sh pinned4
+control-recovery	PASS	http=200	COMPLETED	ledger=8e08ccbd2c887225->ledger=8c6abef93ae13fbd	provider_writes=0->provider_writes=1
+expired-approval-in-window	PASS	http=403	APPROVAL_EXPIRED	ledger=39b5c58c83a87cab->ledger=39b5c58c83a87cab	provider_writes=0->provider_writes=0
+writer-only-signer	PASS	http=403	APPROVER_ROLE_MISSING	ledger=d49b07595c1ef881->ledger=d49b07595c1ef881	provider_writes=0->provider_writes=0
+observed-not-host-read	PASS	http=422	OBSERVED_NOT_HOST_READ	ledger=15562c78eef6d372->ledger=15562c78eef6d372	provider_writes=0->provider_writes=0
+stale-revision	PASS	http=422	OBSERVED_NOT_HOST_READ	ledger=eb9c4b365fd4c004->ledger=eb9c4b365fd4c004	provider_writes=0->provider_writes=0
+marker-change	PASS	http=422	DERIVE_NOT_MUTABLE	ledger=77f4f19c6a73dade->ledger=77f4f19c6a73dade	provider_writes=0->provider_writes=0
+create-only-path	PASS	http=422	DERIVE_NOT_MUTABLE	ledger=35abe8d4c8756e15->ledger=35abe8d4c8756e15	provider_writes=0->provider_writes=0
+exit 0

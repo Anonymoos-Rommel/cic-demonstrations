@@ -1,0 +1,8 @@
+=== packages-verify.sh f04 relay /run/user/1000/cic-demo/runs/rf04/packages
+adoption-1c74ea6676bcf9a91b878609db020ef2f02c049718b6a1b9f78ea3734e881d0d	adoption	instance	ACCEPTED	roles=[{"Member": "subnetId", "Op": "", "Token": "cic-ref:ocid1.compartment.oc1..demoscope0001:prod-subnet"}]
+adoption-47d6c9fa6ea9883545808ffa45a0f925b229b53a446f2c9255c790ea61e325e5	adoption	vcn	ACCEPTED	roles=null
+adoption-dfa5b1d0196cabcb1d60a8eda6eeceec9392790d200a7a86bbc71c7347fcaf7b	adoption	subnet	ACCEPTED	roles=null
+delete-1cb57aa0fcf4689d6729464b2be3649a914e3e00df7defd4930a0d1a60a6e8a7	delete	vcn	ACCEPTED	roles=null
+delete-1fbab00f3575d4d598b55e03f50e36000f7ddee828ad753c87c5e48cefb307fc	delete	instance	ACCEPTED	roles=null
+delete-6c0571b48dbd5ff02575e3d98b0e7f233cccc9097b0362e6c2860776d93b1e2e	delete	subnet	ACCEPTED	roles=null
+exit 0

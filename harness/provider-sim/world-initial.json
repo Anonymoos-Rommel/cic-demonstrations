@@ -1,0 +1,2 @@
+{"vcns": [{"id": "ocid1.vcn.oc1.eu-frankfurt-1.demovcn00000001", "displayName": "prod-vcn", "compartmentId": "ocid1.compartment.oc1..demoscope0001", "lifecycleState": "AVAILABLE", "dnsLabel": "prod", "cidrBlocks": ["10.0.0.0/16", "10.1.0.0/16"], "freeformTags": {"env": "prod", "team": "net"}, "definedTags": {}}],
+ "subnets": [], "instances": [], "attachments": []}

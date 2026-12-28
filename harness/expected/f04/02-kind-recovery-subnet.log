@@ -1,0 +1,17 @@
+=== kind-recovery.sh f04 subnet /run/user/1000/cic-demo/runs/rf04/subnet
+0 adopt vcn: HTTP 200, adopt subnet: HTTP 200
+1 conformant: HTTP 200 ['CONFORMANT']
+chain b5cdc1745aa1 | verdict: ['CONFORMANT'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+-- external drift made at the provider (env tag prod -> dev)
+2 drift: HTTP 200 ['DRIFT']
+chain e984aeac3e14 | verdict: ['DRIFT'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+3 recover (CIC UPDATE): (200, 'COMPLETED', 'b75de1f51bba137c')
+   before: ledger=79362ab91d5d2519 packages=4 provider_reads=4 provider_writes=0
+   after:  ledger=ccca529fdf716aa3 packages=6 provider_reads=5 provider_writes=1
+4 update evidence package: (200, True, '')
+5 conformant-after-update: HTTP 200 ['CONFORMANT']
+chain c9e03356580a | verdict: ['CONFORMANT'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+recovered: CONFORMANT again, fully accepted
+update package offline: accepted = True
+provider writes: 1 ({"method": "PUT", "path": "/20160918/subnets/ocid1.subnet.oc1.eu-frankfurt-1.demosubnet0000001", "status": 200})
+exit 0

@@ -1,0 +1,9 @@
+=== recovery-negative.sh f04
+control-recovery	PASS	http=200	COMPLETED	ledger=34d1c8550c24e9f0->ledger=f5b3032f3f55ce5a	provider_writes=0->provider_writes=1
+expired-approval-in-window	PASS	http=403	APPROVAL_EXPIRED	ledger=6b8bf79b54c6f6bf->ledger=6b8bf79b54c6f6bf	provider_writes=0->provider_writes=0
+writer-only-signer	PASS	http=403	APPROVER_ROLE_MISSING	ledger=04d7948d046dbfeb->ledger=04d7948d046dbfeb	provider_writes=0->provider_writes=0
+observed-not-host-read	PASS	http=422	OBSERVED_NOT_HOST_READ	ledger=a4e76a455c12e4f6->ledger=a4e76a455c12e4f6	provider_writes=0->provider_writes=0
+stale-revision	PASS	http=422	OBSERVED_NOT_HOST_READ	ledger=bf233d66c8e45a57->ledger=bf233d66c8e45a57	provider_writes=0->provider_writes=0
+marker-change	PASS	http=422	DERIVE_NOT_MUTABLE	ledger=56fc6d9301e22900->ledger=56fc6d9301e22900	provider_writes=0->provider_writes=0
+create-only-path	PASS	http=422	DERIVE_NOT_MUTABLE	ledger=44b803abdfc38118->ledger=44b803abdfc38118	provider_writes=0->provider_writes=0
+exit 0

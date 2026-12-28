@@ -1,0 +1,12 @@
+=== boot-volume-controls.sh pinned4 /run/user/1000/cic-demo/runs/pinned4/boot
+positive-one-attached        attachment reads 1, volume reads 1 | boot size in the answer: 50    | HTTP 200 ['INCOMPLETE'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+drift-volume-size            attachment reads 1, volume reads 1 | boot size in the answer: 100   | HTTP 200 ['DRIFT'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+neg-listing-continues        attachment reads 1, volume reads 0 | boot size in the answer: none  | HTTP 200 ['INCOMPLETE'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+neg-two-attached             attachment reads 1, volume reads 0 | boot size in the answer: none  | HTTP 200 ['INCOMPLETE'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+neg-only-detached            attachment reads 1, volume reads 0 | boot size in the answer: none  | HTTP 200 ['INCOMPLETE'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+neg-other-instances-attachment attachment reads 1, volume reads 0 | boot size in the answer: none  | HTTP 200 ['INCOMPLETE'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+neg-volume-id-not-a-volume   attachment reads 1, volume reads 0 | boot size in the answer: none  | HTTP 200 ['INCOMPLETE'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+neg-volume-id-with-a-path    attachment reads 1, volume reads 0 | boot size in the answer: none  | HTTP 200 ['INCOMPLETE'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+neg-volume-not-found         attachment reads 1, volume reads 1 | boot size in the answer: none  | HTTP 200 ['INCOMPLETE'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+neg-no-attachment            attachment reads 1, volume reads 0 | boot size in the answer: none  | HTTP 200 ['INCOMPLETE'] | evidence: VERIFIED | acceptance: ACCEPTED | full_acceptance: ACCEPTED
+exit 0

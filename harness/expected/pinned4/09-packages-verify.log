@@ -1,0 +1,8 @@
+=== packages-verify.sh pinned4 relay /run/user/1000/cic-demo/runs/pinned4/packages
+adoption-6582589b0ba1d85f16952ddb62cd15932a2b2fbc584bc5c025cff80ccd1e38d6	adoption	vcn	ACCEPTED	roles=null
+adoption-86cd49417f501199a90a077a179a55d97dd7b55b4b488ba6c90d1117c91b0615	adoption	subnet	ACCEPTED	roles=null
+adoption-b87beb93d63ddf38bdc1aee9fd3dc22db32fa714de7f711176cf06a849d8da43	adoption	instance	ACCEPTED	roles=[{"Member": "subnetId", "Op": "", "Token": "cic-ref:ocid1.compartment.oc1..demoscope0001:prod-subnet"}]
+delete-2ae9733e6dbfa81c81970a5b8be339ed33d48773c197245bcede90df5c60e979	delete	subnet	ACCEPTED	roles=null
+delete-759d2edf481a9fc45c8607717b5d373f687b259be3bea4fc9000c9ade424ce6c	delete	vcn	ACCEPTED	roles=null
+delete-7c00e3d09eb8926e6f53e26683f66c41ed62e54d6b67fa1ec820c246da691953	delete	instance	ACCEPTED	roles=null
+exit 0

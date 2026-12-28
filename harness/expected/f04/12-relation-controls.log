@@ -1,0 +1,6 @@
+=== relation-controls.sh f04 /run/user/1000/cic-demo/runs/rf04/relation
+expected-subnet	PASS	instance verdict: HTTP 200 ['INCOMPLETE']	relation claim: ESTABLISHED | step=2 RELATION_CONFORMANT	full_acceptance: ACCEPTED
+other-adopted-subnet	PASS	instance verdict: HTTP 200 ['INCOMPLETE']	relation claim: NOT_ESTABLISHED | step=2 RELATION_DRIFT	full_acceptance: NOT_ACCEPTED
+subnet-nothing-holds	PASS	instance verdict: HTTP 200 ['INCOMPLETE']	relation claim: NOT_ESTABLISHED | step=2 RELATION_NOT_VERIFIED	full_acceptance: NOT_ACCEPTED
+PASS 3 of 3
+exit 0

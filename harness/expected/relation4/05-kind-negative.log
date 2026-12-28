@@ -1,0 +1,20 @@
+=== kind-negative.sh relation4 /run/user/1000/cic-demo/runs/r4/kneg
+subnet-control	PASS	subnet	HTTP 200 ['CONFORMANT']	full_acceptance=yes
+subnet-cidr-changed	PASS	subnet	HTTP 200 ['DRIFT']	full_acceptance=yes
+subnet-public-access-flipped	PASS	subnet	HTTP 200 ['DRIFT']	full_acceptance=yes
+subnet-tag-changed	PASS	subnet	HTTP 200 ['DRIFT']	full_acceptance=yes
+subnet-extra-tag	PASS	subnet	HTTP 200 ['DRIFT']	full_acceptance=yes
+subnet-defined-tag-present	PASS	subnet	HTTP 400 []	full_acceptance=no
+subnet-other-parent	PASS	subnet	HTTP 200 ['INCOMPLETE']	full_acceptance=yes
+subnet-parent-missing	PASS	subnet	HTTP 200 ['INCOMPLETE']	full_acceptance=yes
+instance-control	PASS	instance	HTTP 200 ['INCOMPLETE']	full_acceptance=yes
+instance-memory-changed	PASS	instance	HTTP 200 ['DRIFT']	full_acceptance=yes
+instance-cpu-changed	PASS	instance	HTTP 200 ['DRIFT']	full_acceptance=yes
+instance-cpu-reported-as-float	PASS	instance	HTTP 400 []	full_acceptance=no
+instance-image-changed	PASS	instance	HTTP 200 ['DRIFT']	full_acceptance=yes
+instance-zone-changed	PASS	instance	HTTP 200 ['DRIFT']	full_acceptance=yes
+instance-defined-tag-present	PASS	instance	HTTP 400 []	full_acceptance=no
+instance-subnet-relation-other	PASS	instance	HTTP 200 ['INCOMPLETE']	full_acceptance=no
+instance-no-vnic-attachment	PASS	instance	HTTP 200 ['INCOMPLETE']	full_acceptance=no
+PASS 17 of 17
+exit 0
